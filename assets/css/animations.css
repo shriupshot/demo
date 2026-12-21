@@ -1,0 +1,14 @@
+@keyframes float{50%{transform:translateY(-16px) rotate(6deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:translateY(20px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes pulse{50%{transform:translateY(-4px) scale(1.05)}}
+.hero-rise{animation:rise .8s ease both}
+.hero-rise.d2{animation-delay:.15s}.hero-rise.d3{animation-delay:.3s}
+.reveal{opacity:0;transform:translateY(24px) scale(.96);transition:opacity .6s,transform .6s;transition-delay:calc(var(--i,0)*90ms)}
+.reveal.in{opacity:1;transform:none}
+.card.reveal.in:hover{transform:translateY(-6px)}
+.btn-jump:hover{transform:translateY(-4px) scale(1.04);animation:pulse .6s}
+.btn-jump:hover .leaf{display:inline-block;transform:rotate(-20deg)}
+.btn{transition:transform .25s,background .25s}
+.stat.in b{animation:pop .6s both}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
