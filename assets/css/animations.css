@@ -1,14 +1,26 @@
-@keyframes float{50%{transform:translateY(-16px) rotate(6deg)}}
-@keyframes rise{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
-@keyframes pop{from{opacity:0;transform:translateY(20px) scale(.94)}to{opacity:1;transform:none}}
-@keyframes pulse{50%{transform:translateY(-4px) scale(1.05)}}
-.hero-rise{animation:rise .8s ease both}
-.hero-rise.d2{animation-delay:.15s}.hero-rise.d3{animation-delay:.3s}
-.reveal{opacity:0;transform:translateY(24px) scale(.96);transition:opacity .6s,transform .6s;transition-delay:calc(var(--i,0)*90ms)}
-.reveal.in{opacity:1;transform:none}
-.card.reveal.in:hover{transform:translateY(-6px)}
-.btn-jump:hover{transform:translateY(-4px) scale(1.04);animation:pulse .6s}
-.btn-jump:hover .leaf{display:inline-block;transform:rotate(-20deg)}
-.btn{transition:transform .25s,background .25s}
-.stat.in b{animation:pop .6s both}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+@keyframes float{50%{transform:translateY(-18px) rotate(8deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes marq{to{transform:translateX(-50%)}}
+@keyframes morph{0%,100%{border-radius:60% 40% 55% 45%/50% 60% 40% 50%}50%{border-radius:40% 60% 45% 55%/60% 40% 60% 40%}}
+@keyframes pop{0%{opacity:0;transform:scale(.7) translateY(20px)}70%{transform:scale(1.06)}100%{opacity:1;transform:none}}
+@keyframes jump{0%,12%,100%{transform:translateY(0)}4%{transform:translateY(-14px)}8%{transform:translateY(0)}10%{transform:translateY(-5px)}}
+@keyframes wob{50%{transform:translateY(-8px)}}
+/* word-by-word headline slide */
+.split-words .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.08em;margin-right:.22em}
+.split-words .w>span{display:inline-block;transform:translateY(110%);animation:slideup .8s cubic-bezier(.2,.9,.3,1) forwards;animation-delay:calc(var(--i)*90ms + 150ms)}
+@keyframes slideup{to{transform:none}}
+/* scroll reveals */
+[data-a]{opacity:0;transition:opacity .7s,transform .8s cubic-bezier(.2,.9,.3,1.15);transition-delay:calc(var(--d,0)*90ms)}
+[data-a=up]{transform:translateY(50px)}
+[data-a=left]{transform:translateX(-80px)}
+[data-a=right]{transform:translateX(80px)}
+[data-a=pop]{transform:scale(.6)}
+[data-a].in{opacity:1;transform:none}
+.card[data-a].in,.tile[data-a].in{transition:transform .3s cubic-bezier(.3,1.8,.5,1),box-shadow .3s,opacity .7s}
+.chip{animation:pop .7s both,wob 4s 1s ease-in-out infinite}.c1{animation-delay:1.1s,1.8s}.c2{animation-delay:1.3s,2s}.c3{animation-delay:1.5s,2.2s}
+.badge{animation:pop .8s .9s both}
+.btn{transition:transform .25s cubic-bezier(.3,1.8,.5,1),filter .2s}
+.btn:hover{filter:brightness(1.07)}
+.btn-jump:hover,.btn:hover{animation:jump .7s}
+.tilt{transition:transform .15s}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}[data-a]{opacity:1;transform:none}.split-words .w>span{transform:none}html{scroll-behavior:auto}}
