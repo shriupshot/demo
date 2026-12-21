@@ -21,6 +21,6 @@
 .badge{animation:pop .8s .9s both}
 .btn{transition:transform .25s cubic-bezier(.3,1.8,.5,1),filter .2s}
 .btn:hover{filter:brightness(1.07)}
-.btn-jump:hover,.btn:hover{animation:jump .7s}
+@media (hover:hover){.btn:hover{animation:jump .7s}}
 .tilt{transition:transform .15s}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}[data-a]{opacity:1;transform:none}.split-words .w>span{transform:none}html{scroll-behavior:auto}}
