@@ -164,14 +164,15 @@ input:focus,select:focus{border-color:var(--leaf);transform:scale(1.015);outline
 .dots button::after{content:"";position:absolute;inset:-18px -6px}
 .dots button.on{width:34px;background:var(--forest)}
 /* links: no underline, clear hover */
-.foot-links a,.site-footer ul a{display:inline-block;transition:transform .2s,color .2s}
+.foot-links a{display:inline-block;transition:transform .2s,color .2s}
 .site-footer a:hover{color:var(--lime)}
 .foot-links a:hover{transform:translateX(5px)}
 .info-list a:hover,.faq a:hover{color:var(--leaf)}
 /* social icons */
 .social-icons{list-style:none;padding:0;display:flex;gap:.7rem;margin-top:1.2rem;flex-wrap:wrap}
-.social-icons a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.12);color:#fff;transition:transform .3s cubic-bezier(.3,1.8,.5,1),background .2s,color .2s}
-.social-icons svg{width:22px;height:22px}
+.social-icons a{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none;line-height:0;background:rgba(255,255,255,.12);color:#fff;transition:transform .3s cubic-bezier(.3,1.8,.5,1),background .2s,color .2s}
+.social-icons svg{width:22px;height:22px;display:block;flex:none}
+.social-icons li{margin:0!important;line-height:0}
 .social-icons a:hover{background:var(--gold);color:var(--pestle);transform:translateY(-6px) rotate(-6deg)}
 .info-list+h3+.social-icons a,.split .social-icons a{background:var(--sage);color:var(--forest)}
 .split .social-icons a:hover{background:var(--gold)}
@@ -194,3 +195,6 @@ input[aria-invalid]{border-color:#a3261a}
 .tab{white-space:nowrap}
 @media (hover:none){.card:hover,.tile:hover{transform:none;box-shadow:inherit}}
 main{overflow-x:clip}
+
+.avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;border:3px solid #fff;margin-bottom:.6rem}
+.who{display:flex;align-items:center;gap:.7rem}.who img{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:none}
