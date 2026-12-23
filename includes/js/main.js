@@ -1,0 +1,5 @@
+document.documentElement.classList.add('js');
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const x=e.target;io.unobserve(x);x.classList.add('in');const n=+x.dataset.count;if(n&&!still){let t0;const f=t=>{t0??=t;const p=Math.min((t-t0)/1200,1);x.textContent=Math.round(n*p).toLocaleString('en-IN')+x.dataset.suffix;p<1&&requestAnimationFrame(f)};requestAnimationFrame(f)}}),{threshold:.15});
+document.querySelectorAll('.reveal,.pop,[data-count]').forEach(x=>io.observe(x));
+document.querySelector('form')?.addEventListener('submit',e=>{e.preventDefault();const f=e.target,o=f.querySelector('output');if(f.checkValidity())o.textContent='Details look complete, but this demo form is not connected yet, so nothing was sent.';else f.reportValidity()});

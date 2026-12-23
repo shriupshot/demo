@@ -1,0 +1,4 @@
+:root{--g:#0A4021;--s:#E68A1E;--b:#2B5B84;--m:#8F2429;--mut:#6C757D;--tint:#EEF5F0;--ink:#141414}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font:16px/1.65 'Plus Jakarta Sans',system-ui,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.2;color:var(--g);margin-bottom:.6rem}h1{font-size:clamp(2.1rem,6vw,4rem)}h2{font-size:clamp(1.6rem,4vw,2.4rem)}
+img{max-width:100%;display:block}a{color:var(--g)}:focus-visible{outline:3px solid var(--s);outline-offset:2px}

@@ -1,0 +1,5 @@
+fetch('includes/header-footer.html').then(r=>r.text()).then(t=>{const d=new DOMParser().parseFromString(t,'text/html');for(const n of ['header','footer'])document.querySelector(n).replaceChildren(d.getElementById('t-'+n).content.cloneNode(true));
+const page=location.pathname.split('/').pop()||'index.html';document.querySelector(`nav a[href="${page}"]`)?.setAttribute('aria-current','page');
+const m=document.getElementById('menu'),v=document.querySelector('nav'),set=o=>{v.classList.toggle('open',o);m.setAttribute('aria-expanded',o);m.textContent=o?'Close':'Menu'};
+m.onclick=()=>set(!v.classList.contains('open'));v.onclick=e=>e.target.closest('a')&&set(false);addEventListener('keydown',e=>e.key==='Escape'&&set(false));
+const up=document.getElementById('top');up.onclick=()=>scrollTo({top:0});const s=()=>{document.querySelector('header').classList.toggle('small',scrollY>40);up.classList.toggle('show',scrollY>500)};addEventListener('scroll',s,{passive:true});s()}).catch(()=>{});
