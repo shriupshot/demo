@@ -1,4 +1,4 @@
-/* Headline animation, four panels and button ripple */
+/* Headline animation and button ripple */
 
 (() => {
   const still = matchMedia("(prefers-reduced-motion:reduce)").matches;
@@ -10,17 +10,6 @@
       .map((w, i) => `<span class="w" aria-hidden="true"><span style="--i:${i}">${w}</span></span>`)
       .join(" ");
   }
-  const q = [...document.querySelectorAll(".quad button")];
-  q.forEach((b) =>
-    ["pointerenter", "focus", "click"].forEach((ev) =>
-      b.addEventListener(ev, () =>
-        q.forEach((x) => {
-          x.classList.toggle("on", x === b);
-          x.setAttribute("aria-pressed", x === b);
-        }),
-      ),
-    ),
-  );
   document.addEventListener("click", (e) => {
     const b = e.target.closest(".btn");
     if (b && !still) {

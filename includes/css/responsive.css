@@ -92,3 +92,46 @@ body {
     padding: 0;
   }
 }
+
+/* ---------- Compact statistics on phones ---------- */
+@media (max-width: 600px) {
+  .stats .wrap {
+    width: calc(100% - 1rem);
+    margin-top: -1.5rem;
+    padding: 0.9rem 0.4rem;
+    border-radius: 18px;
+  }
+  .stats .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.6rem 0.25rem;
+    margin: 0;
+    font-size: 0.68rem;
+    line-height: 1.35;
+  }
+  .stats .ic {
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
+    font-size: 0.85rem;
+    margin-bottom: 0.35rem;
+  }
+  .stats b {
+    font-size: 1.05rem;
+  }
+  .stats .pop:nth-child(5) {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-top: 1px solid #0a40211f;
+    padding-top: 0.6rem;
+  }
+  .stats .pop:nth-child(5) .ic {
+    margin: 0;
+  }
+  .stats .note {
+    font-size: 0.65rem;
+    margin-top: 0.5rem;
+  }
+}
