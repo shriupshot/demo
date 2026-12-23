@@ -1,12 +1,165 @@
-.hero:not(.page){animation:arch 1.2s cubic-bezier(.77,0,.18,1) both}@keyframes arch{from{clip-path:inset(10% 28% 0 28% round 45vw 45vw 0 0)}to{clip-path:inset(0 0 0 0 round 0 0 0 0)}}
-.hero h1{animation:none!important}.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}.w>span{display:inline-block;animation:word 1s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*.09s + .35s)}@keyframes word{from{transform:translateY(115%) rotate(6deg)}}
-.quad{display:flex;gap:.8rem;height:460px;margin-top:2rem}.quad button{flex:1;min-width:0;position:relative;overflow:hidden;border:0;border-radius:200px 200px 24px 24px;background:var(--c);color:#fff;text-align:left;padding:2rem 1.4rem;display:flex;flex-direction:column;justify-content:flex-end;font:inherit;cursor:pointer;transition:flex .7s cubic-bezier(.77,0,.18,1),border-radius .7s}
-.quad button.on{flex:3.2;border-radius:32px}.quad svg.lucide{width:44px;height:44px;margin-bottom:auto;align-self:center;margin-top:1rem;transition:.6s}.quad .on svg.lucide{transform:rotate(360deg) scale(1.4);align-self:flex-start;margin-left:1rem}.quad strong{font:600 1.5rem Outfit,sans-serif}.quad em{font-style:normal;display:block;max-width:300px;max-height:0;opacity:0;overflow:hidden;transition:.5s}.quad .on em{max-height:140px;opacity:1;transition-delay:.3s}
-.js .split>.reveal img{clip-path:inset(-30px -30px 100% -30px);transition:clip-path 1.1s cubic-bezier(.77,0,.18,1),transform .6s}.js .split>.reveal.in img{clip-path:inset(-30px)}
-h2{background:linear-gradient(90deg,var(--b) 25%,var(--s) 0 50%,var(--m) 0 75%,var(--g) 0) left bottom/0 5px no-repeat;width:fit-content;max-width:100%;padding-bottom:.5rem;transition:background-size 1s cubic-bezier(.77,0,.18,1)}h2.lit{background-size:96px 5px}
-#glide{position:absolute;z-index:-1;left:0;top:0;border-radius:99px;background:#e68a1e33;transition:.45s cubic-bezier(.3,1.4,.4,1);opacity:0;pointer-events:none}nav>ul{position:relative;isolation:isolate}nav>ul>li>a:hover{background:none}
-#ring{position:fixed;left:-20px;top:-20px;width:40px;height:40px;border:2px solid var(--s);border-radius:50%;pointer-events:none;z-index:40;opacity:0;transition:scale .25s,opacity .25s,background .25s}#ring.big{scale:1.6;background:#e68a1e22}
-.rip{position:absolute;width:12px;height:12px;margin:-6px;border-radius:50%;background:#fff9;animation:rip .6s ease-out forwards;pointer-events:none}@keyframes rip{to{scale:22;opacity:0}}
-label{transition:color .25s,translate .25s}label:focus-within{color:var(--g);translate:6px 0}
-@media(max-width:820px){.quad{flex-direction:column;height:620px}.quad button,.quad button.on{border-radius:24px;padding:1rem 1.4rem}.quad svg.lucide,.quad .on svg.lucide{width:28px;height:28px;margin:0 0 auto;align-self:flex-start}#glide{display:none}}
-@media(prefers-reduced-motion:reduce){#ring{display:none}.hero:not(.page){clip-path:none}}
+/* Crest-inspired effects: hero arch, four panels, reveals */
+
+.hero:not(.page) {
+  animation: arch 1.2s cubic-bezier(0.77, 0, 0.18, 1) both;
+}
+@keyframes arch {
+  from {
+    clip-path: inset(10% 28% 0 28% round 45vw 45vw 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0 round 0 0 0 0);
+  }
+}
+.hero h1 {
+  animation: none !important;
+}
+.w {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  padding-bottom: 0.08em;
+}
+.w > span {
+  display: inline-block;
+  animation: word 1s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  animation-delay: calc(var(--i) * 0.09s + 0.35s);
+}
+@keyframes word {
+  from {
+    transform: translateY(115%) rotate(6deg);
+  }
+}
+
+/* ---------- Four crest panels ---------- */
+.quad {
+  display: flex;
+  gap: 0.8rem;
+  height: 460px;
+  margin-top: 2rem;
+}
+.quad button {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+  border: 0;
+  border-radius: 200px 200px 24px 24px;
+  background: var(--c);
+  color: #fff;
+  text-align: left;
+  padding: 2rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  font: inherit;
+  cursor: pointer;
+  transition:
+    flex 0.7s cubic-bezier(0.77, 0, 0.18, 1),
+    border-radius 0.7s;
+}
+.quad button.on {
+  flex: 3.2;
+  border-radius: 32px;
+}
+.quad svg.lucide {
+  width: 44px;
+  height: 44px;
+  margin-bottom: auto;
+  align-self: center;
+  margin-top: 1rem;
+  transition: 0.6s;
+}
+.quad .on svg.lucide {
+  transform: rotate(360deg) scale(1.4);
+  align-self: flex-start;
+  margin-left: 1rem;
+}
+.quad strong {
+  font:
+    600 1.5rem Outfit,
+    sans-serif;
+}
+.quad em {
+  font-style: normal;
+  display: block;
+  max-width: 300px;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: 0.5s;
+}
+.quad .on em {
+  max-height: 140px;
+  opacity: 1;
+  transition-delay: 0.3s;
+}
+.js .split > .reveal img {
+  clip-path: inset(-30px -30px 100% -30px);
+  transition:
+    clip-path 1.1s cubic-bezier(0.77, 0, 0.18, 1),
+    transform 0.6s;
+}
+.js .split > .reveal.in img {
+  clip-path: inset(-30px);
+}
+h2 {
+  background: linear-gradient(90deg, var(--b) 25%, var(--s) 0 50%, var(--m) 0 75%, var(--g) 0) left
+    bottom/0 5px no-repeat;
+  width: fit-content;
+  max-width: 100%;
+  padding-bottom: 0.5rem;
+  transition: background-size 1s cubic-bezier(0.77, 0, 0.18, 1);
+}
+h2.lit {
+  background-size: 96px 5px;
+}
+
+.rip {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  margin: -6px;
+  border-radius: 50%;
+  background: #fff9;
+  animation: rip 0.6s ease-out forwards;
+  pointer-events: none;
+}
+@keyframes rip {
+  to {
+    scale: 22;
+    opacity: 0;
+  }
+}
+label {
+  transition:
+    color 0.25s,
+    translate 0.25s;
+}
+label:focus-within {
+  color: var(--g);
+  translate: 6px 0;
+}
+@media (max-width: 820px) {
+  .quad {
+    flex-direction: column;
+    height: 620px;
+  }
+  .quad button,
+  .quad button.on {
+    border-radius: 24px;
+    padding: 1rem 1.4rem;
+  }
+  .quad svg.lucide,
+  .quad .on svg.lucide {
+    width: 28px;
+    height: 28px;
+    margin: 0 0 auto;
+    align-self: flex-start;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero:not(.page) {
+    clip-path: none;
+  }
+}

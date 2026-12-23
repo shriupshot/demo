@@ -1,11 +1,142 @@
-.sub{opacity:0;visibility:hidden;transform:translateY(12px) scale(.96);transition:.3s var(--e)}li:hover>.sub,li:focus-within>.sub{opacity:1;visibility:visible;transform:none}
-nav a{transition:background .25s,color .25s,translate .25s var(--e)}nav a:hover{translate:0 -2px}
-.btn{transition:translate .3s var(--e),box-shadow .3s}.btn:hover{translate:0 -3px;box-shadow:0 14px 30px #00000033}.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,#fff6 50%,transparent 70%);translate:-120% 0}.btn:hover::after{translate:120% 0;transition:translate .7s}
-.hero::before{animation:zoom 18s ease-in-out infinite alternate}@keyframes zoom{to{transform:scale(1.12)}}.hero .wrap>*{animation:rise .9s var(--e) both}.hero .wrap>:nth-child(2){animation-delay:.15s}.hero .wrap>:nth-child(n+3){animation-delay:.3s}@keyframes rise{from{opacity:0;transform:translateY(40px);filter:blur(8px)}}
-.js .reveal,.js .pop,.js ol li{opacity:0;transform:translateY(40px) scale(.97);transition:opacity .7s var(--e),transform .7s var(--e),translate .35s var(--e),box-shadow .35s;transition-delay:var(--w,0s),var(--w,0s),0s,0s}.js .split>.reveal:first-child{transform:translateX(-50px)}.js .split>.reveal:last-child{transform:translateX(50px)}.js .in.in.in{opacity:1;transform:none}
-.card:hover{translate:0 -10px;box-shadow:0 28px 60px #05261426}.card::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(260px at var(--x,50%) var(--y,50%),#e68a1e1f,transparent);opacity:0;transition:.3s}.card:hover::after{opacity:1}
-.ic{transition:.4s var(--e)}.card:hover .ic,.pop:hover .ic{transform:rotate(-8deg) scale(1.12);background:var(--g);color:#fff}
-.frame img,.split img{transition:transform .8s var(--e)}.card:hover .frame img{transform:scale(1.1)}.split img:hover{transform:translateY(-8px)}
-.strip div{animation:run 30s linear infinite}@keyframes run{to{transform:translateX(-50%)}}
-#top{opacity:0;visibility:hidden;transform:scale(.5);transition:.35s var(--e)}#top.show{opacity:1;visibility:visible;transform:none}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* Transitions and animations */
+
+.sub {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px) scale(0.96);
+  transition: 0.3s var(--e);
+}
+li:hover > .sub,
+li:focus-within > .sub {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+nav a {
+  transition:
+    background 0.25s,
+    color 0.25s,
+    translate 0.25s var(--e);
+}
+nav a:hover {
+  translate: 0 -2px;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  transition:
+    translate 0.3s var(--e),
+    box-shadow 0.3s;
+}
+.btn:hover {
+  translate: 0 -3px;
+  box-shadow: 0 14px 30px #00000033;
+}
+.btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 30%, #fff6 50%, transparent 70%);
+  translate: -120% 0;
+}
+.btn:hover::after {
+  translate: 120% 0;
+  transition: translate 0.7s;
+}
+.hero::before {
+  animation: zoom 18s ease-in-out infinite alternate;
+}
+@keyframes zoom {
+  to {
+    transform: scale(1.12);
+  }
+}
+.hero .wrap > * {
+  animation: rise 0.9s var(--e) both;
+}
+.hero .wrap > :nth-child(2) {
+  animation-delay: 0.15s;
+}
+.hero .wrap > :nth-child(n + 3) {
+  animation-delay: 0.3s;
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+    filter: blur(8px);
+  }
+}
+.js .reveal,
+.js .pop,
+.js ol li {
+  opacity: 0;
+  transform: translateY(40px) scale(0.97);
+  transition:
+    opacity 0.7s var(--e),
+    transform 0.7s var(--e),
+    translate 0.35s var(--e),
+    box-shadow 0.35s;
+  transition-delay: var(--w, 0s), var(--w, 0s), 0s, 0s;
+}
+.js .split > .reveal:first-child {
+  transform: translateX(-50px);
+}
+.js .split > .reveal:last-child {
+  transform: translateX(50px);
+}
+.js .in.in.in {
+  opacity: 1;
+  transform: none;
+}
+.card:hover {
+  translate: 0 -10px;
+  box-shadow: 0 28px 60px #05261426;
+}
+.ic {
+  transition: 0.4s var(--e);
+}
+.card:hover .ic,
+.pop:hover .ic {
+  transform: rotate(-8deg) scale(1.12);
+  background: var(--g);
+  color: #fff;
+}
+.frame img,
+.split img {
+  transition: transform 0.8s var(--e);
+}
+.card:hover .frame img {
+  transform: scale(1.1);
+}
+.split img:hover {
+  transform: translateY(-8px);
+}
+.strip div {
+  animation: run 30s linear infinite;
+}
+@keyframes run {
+  to {
+    transform: translateX(-50%);
+  }
+}
+#top {
+  opacity: 0;
+  visibility: hidden;
+  transform: scale(0.5);
+  transition: 0.35s var(--e);
+}
+#top.show {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
