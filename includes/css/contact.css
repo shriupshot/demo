@@ -203,3 +203,16 @@ small {
     grid-template-columns: 1fr;
   }
 }
+
+/* Phone and map links */
+.info p a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.15rem 0;
+  color: var(--g);
+  font-weight: 600;
+}
+.info .card {
+  grid-template-columns: 54px minmax(0, 1fr);
+}
