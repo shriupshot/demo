@@ -399,3 +399,24 @@ footer strong {
   transform-origin: left;
   transform: scaleX(0);
 }
+
+/* Floating WhatsApp button (all pages) */
+.float-wa {
+  position: fixed;
+  left: 1.2rem;
+  bottom: 1.2rem;
+  z-index: 8;
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #12733f;
+  font-size: 1.5rem;
+  box-shadow: 0 10px 25px #0004;
+}
+footer a.float-wa {
+  display: grid;
+  color: #fff;
+  translate: none;
+}
