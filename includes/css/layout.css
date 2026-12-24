@@ -420,3 +420,9 @@ footer a.float-wa {
   color: #fff;
   translate: none;
 }
+
+/* Compact footer phone numbers */
+footer a[href^="tel:"] {
+  padding: 0;
+  line-height: 1.5;
+}

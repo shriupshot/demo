@@ -68,11 +68,18 @@
       </section>
       <section class="soft">
         <div class="wrap duo">
-          <a class="discover reveal" href="about.html"
-            ><img src="assets/img/building.jpg" alt="Delhi World School building" /><span
-              ><em>Discover</em> Delhi World School</span
-            ></a
-          >
+          <div class="reveal video">
+            <!-- Replace assets/video/discover.mp4 with the school video -->
+            <video
+              controls
+              playsinline
+              preload="metadata"
+              poster="assets/img/video-poster.jpg"
+              aria-label="Discover Delhi World School video"
+            >
+              <source src="assets/video/discover.mp4" type="video/mp4" />
+            </video>
+          </div>
           <div class="reveal">
             <p class="label">About Delhi World School</p>
             <h2>Nurturing Young Minds. Inspiring Tomorrow’s Leaders.</h2>
@@ -99,51 +106,62 @@
             </p>
           </div>
           <div class="paths">
-            <a class="path reveal" href="academics.html"
-              ><span class="avatar"
-                ><i data-lucide="blocks" aria-hidden="true"></i
-                ><img src="assets/img/early.jpg" alt="" onerror="this.remove()" /></span
+            <div class="path reveal">
+              <span class="avatar"
+                ><img
+                  src="assets/img/early.jpg"
+                  alt="Early years student"
+                  onerror="this.onerror=null;this.src='assets/img/early.svg'" /></span
               ><span
                 ><strong>Early Years</strong><small>Ages 3 to 5</small
                 ><span
                   >Building strong foundations through exploration, creativity and joyful
                   learning.</span
                 ></span
-              ><i data-lucide="chevron-right" aria-hidden="true"></i></a
-            ><a class="path reveal" href="academics.html"
-              ><span class="avatar"
-                ><i data-lucide="pencil" aria-hidden="true"></i
-                ><img src="assets/img/primary.jpg" alt="" onerror="this.remove()" /></span
+              >
+            </div>
+            <div class="path reveal">
+              <span class="avatar"
+                ><img
+                  src="assets/img/primary.jpg"
+                  alt="Primary years student"
+                  onerror="this.onerror=null;this.src='assets/img/primary.svg'" /></span
               ><span
                 ><strong>Primary School</strong><small>Ages 6 to 10</small
                 ><span
                   >Developing essential knowledge, independent thinking and a love for
                   discovery.</span
                 ></span
-              ><i data-lucide="chevron-right" aria-hidden="true"></i></a
-            ><a class="path reveal" href="academics.html"
-              ><span class="avatar"
-                ><i data-lucide="flask-conical" aria-hidden="true"></i
-                ><img src="assets/img/middle.jpg" alt="" onerror="this.remove()" /></span
+              >
+            </div>
+            <div class="path reveal">
+              <span class="avatar"
+                ><img
+                  src="assets/img/middle.jpg"
+                  alt="Middle years student"
+                  onerror="this.onerror=null;this.src='assets/img/middle.svg'" /></span
               ><span
                 ><strong>Middle School</strong><small>Ages 11 to 13</small
                 ><span
                   >Encouraging critical thinking, collaboration and deeper subject
                   understanding.</span
                 ></span
-              ><i data-lucide="chevron-right" aria-hidden="true"></i></a
-            ><a class="path reveal" href="academics.html"
-              ><span class="avatar"
-                ><i data-lucide="graduation-cap" aria-hidden="true"></i
-                ><img src="assets/img/secondary.jpg" alt="" onerror="this.remove()" /></span
+              >
+            </div>
+            <div class="path reveal">
+              <span class="avatar"
+                ><img
+                  src="assets/img/secondary.jpg"
+                  alt="Secondary years student"
+                  onerror="this.onerror=null;this.src='assets/img/secondary.svg'" /></span
               ><span
                 ><strong>Secondary School</strong><small>Ages 14 to 16</small
                 ><span
                   >Preparing students for academic excellence, future opportunities and global
                   success.</span
                 ></span
-              ><i data-lucide="chevron-right" aria-hidden="true"></i
-            ></a>
+              ><i data-lucide="chevron-right" aria-hidden="true"></i>
+            </div>
           </div>
         </div>
       </section>
@@ -185,33 +203,31 @@
           </div>
         </div>
       </section>
-      <section>
+      <section class="instagram-section" id="dwsInstagram">
         <div class="wrap">
           <div class="head reveal">
-            <p class="label">Gallery</p>
+            <p class="label">Instagram</p>
             <h2>Connect with Delhi World School</h2>
             <p>
               Discover the moments, memories and milestones that make our school community special.
             </p>
+            <p class="actions center">
+              <a
+                class="btn"
+                href="https://www.instagram.com/dwsnagarkurnool/"
+                target="_blank"
+                rel="noopener"
+                ><i data-lucide="instagram" aria-hidden="true"></i>Follow @dwsnagarkurnool</a
+              >
+            </p>
           </div>
-          <div class="shots">
-            <a class="shot pop" href="gallery.html" aria-label="Open gallery: Our building"
-              ><img src="assets/img/building.jpg" alt="Our building" /><span
-                ><i data-lucide="images" aria-hidden="true"></i>Our building</span
-              ></a
-            ><a class="shot pop" href="gallery.html" aria-label="Open gallery: Sports court"
-              ><img src="assets/img/court.jpg" alt="Sports court" /><span
-                ><i data-lucide="images" aria-hidden="true"></i>Sports court</span
-              ></a
-            ><a class="shot pop" href="gallery.html" aria-label="Open gallery: Reading circle"
-              ><img src="assets/img/garden.jpg" alt="Reading circle" /><span
-                ><i data-lucide="images" aria-hidden="true"></i>Reading circle</span
-              ></a
-            ><a class="shot pop" href="gallery.html" aria-label="Open gallery: Shade tree"
-              ><img src="assets/img/tree.jpg" alt="Shade tree" /><span
-                ><i data-lucide="images" aria-hidden="true"></i>Shade tree</span
-              ></a
-            >
+          <!-- Live profile and posts from Instagram. To use an Elfsight feed instead, replace the iframe with your own Elfsight widget code. -->
+          <div class="insta">
+            <iframe
+              src="https://www.instagram.com/dwsnagarkurnool/embed/"
+              title="Delhi World School on Instagram"
+              loading="lazy"
+            ></iframe>
           </div>
         </div>
       </section>

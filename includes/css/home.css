@@ -44,3 +44,12 @@ em { font-family: "Playfair Display", serif; font-weight: 400; }
   .tiles, .shots { grid-template-columns: 1fr 1fr; gap: .7rem; }
   .tile figcaption { font-size: .8rem; }
 }
+
+/* Video */
+.video video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 24px; background: #052614; box-shadow: 0 25px 60px #0526142e; }
+
+/* Instagram feed */
+.center { justify-content: center; }
+.insta { max-width: 540px; margin: auto; overflow: hidden; border-radius: 24px; box-shadow: 0 20px 55px #0526141f; }
+.insta iframe { display: block; width: 100%; height: 680px; border: 0; background: #fff; }
+@media (max-width: 500px) { .insta iframe { height: 560px; } }
