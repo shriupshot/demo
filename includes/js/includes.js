@@ -1,6 +1,6 @@
 /* Loads the shared header and footer; menu and scroll behaviour */
 
-fetch("includes/header-footer.html?v=20")
+fetch("includes/header-footer.html?v=21")
   .then((r) => r.text())
   .then((t) => {
     const d = new DOMParser().parseFromString(t, "text/html");

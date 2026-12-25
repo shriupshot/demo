@@ -8,17 +8,16 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap"
     />
-    <link rel="stylesheet" href="includes/css/tokens.css?v=20" />
-    <link rel="stylesheet" href="includes/css/layout.css?v=20" />
-    <link rel="stylesheet" href="includes/css/motion.css?v=20" />
-    <link rel="stylesheet" href="includes/css/responsive.css?v=20" />
+    <link rel="stylesheet" href="includes/css/tokens.css?v=21" />
+    <link rel="stylesheet" href="includes/css/layout.css?v=21" />
+    <link rel="stylesheet" href="includes/css/motion.css?v=21" />
+    <link rel="stylesheet" href="includes/css/responsive.css?v=21" />
     <script defer src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
-    <script defer src="includes/js/includes.js?v=20"></script>
-    <script defer src="includes/js/main.js?v=20"></script>
-    <link rel="stylesheet" href="includes/css/signature.css?v=20" />
-    <script defer src="includes/js/signature.js?v=20"></script>
-    <link rel="stylesheet" href="includes/css/contact.css?v=20" />
-    <script defer src="includes/js/contact.js?v=20"></script>
+    <script defer src="includes/js/includes.js?v=21"></script>
+    <script defer src="includes/js/main.js?v=21"></script>
+    <link rel="stylesheet" href="includes/css/signature.css?v=21" />
+    <script defer src="includes/js/signature.js?v=21"></script>
+    <link rel="stylesheet" href="includes/css/contact.css?v=21" />
   </head>
   <body>
 
@@ -35,15 +34,13 @@
       <!-- Section -->
       <section class="hero page">
         <div class="wrap">
-          <h1>Contact us</h1>
-          <p>Tell us what you would like to know.</p>
+          <h1>Contact Us</h1>
+          <p>Visit, call or write to us.</p>
         </div>
       </section>
 
       <!-- Section -->
-      <section class="tint" id="enquiry">
-        <div class="wrap contact">
-          <div class="info">
+      <section class="tint"><div class="wrap details"><div class="info">
             <article class="card reveal">
               <span class="ic"><i data-lucide="map-pin" aria-hidden="true"></i></span>
               <h3>Visit us</h3>
@@ -65,105 +62,7 @@
               <p>[Days and timings]</p>
             </article>
           </div>
-          <div class="panel reveal">
-            <form id="enq" class="cf" novalidate>
-              <h2>Admission enquiry</h2>
-              <p>Fields marked * are needed.</p>
-              <div class="meter" aria-hidden="true"><span></span></div>
-              <div class="fields">
-                <div class="f">
-                  <i data-lucide="user" aria-hidden="true"></i
-                  ><input id="parent" placeholder=" " required autocomplete="name" /><label
-                    for="parent"
-                    >Parent’s name *</label
-                  ><small id="parent-e" data-msg="Enter your name."></small>
-                </div>
-                <div class="f">
-                  <i data-lucide="baby" aria-hidden="true"></i
-                  ><input id="child" placeholder=" " /><label for="child">Child’s name</label
-                  ><small id="child-e" data-msg=""></small>
-                </div>
-                <div class="f">
-                  <i data-lucide="phone" aria-hidden="true"></i
-                  ><input
-                    id="mobile"
-                    placeholder=" "
-                    type="tel"
-                    inputmode="numeric"
-                    maxlength="10"
-                    pattern="[6-9][0-9]{9}"
-                    required
-                    autocomplete="tel-national"
-                  /><label for="mobile">Mobile number *</label
-                  ><small id="mobile-e" data-msg="Enter a 10-digit mobile number."></small>
-                </div>
-                <div class="f">
-                  <i data-lucide="mail" aria-hidden="true"></i
-                  ><input
-                    id="email"
-                    placeholder=" "
-                    type="email"
-                    required
-                    autocomplete="email"
-                  /><label for="email">Email *</label
-                  ><small id="email-e" data-msg="Enter a valid email address."></small>
-                </div>
-                <fieldset class="wide">
-                  <legend>Grade sought *</legend>
-                  <label class="chip"
-                    ><input type="radio" name="grade" value="Early years" required /><span
-                      >Early years</span
-                    ></label
-                  ><label class="chip"
-                    ><input type="radio" name="grade" value="Grades 1–5" required /><span
-                      >Grades 1–5</span
-                    ></label
-                  ><label class="chip"
-                    ><input type="radio" name="grade" value="Grades 6–8" required /><span
-                      >Grades 6–8</span
-                    ></label
-                  ><label class="chip"
-                    ><input type="radio" name="grade" value="Grades 9–12" required /><span
-                      >Grades 9–12</span
-                    ></label
-                  ><small data-msg="Choose one option."></small>
-                </fieldset>
-                <fieldset class="wide">
-                  <legend>I would like to</legend>
-                  <label class="chip"
-                    ><input type="radio" name="topic" value="Know about admission" /><span
-                      >Know about admission</span
-                    ></label
-                  ><label class="chip"
-                    ><input type="radio" name="topic" value="Visit the campus" /><span
-                      >Visit the campus</span
-                    ></label
-                  ><label class="chip"
-                    ><input type="radio" name="topic" value="Ask about fees" /><span
-                      >Ask about fees</span
-                    ></label
-                  ><small data-msg="Choose one option."></small>
-                </fieldset>
-                <div class="f wide">
-                  <i data-lucide="message-square" aria-hidden="true"></i
-                  ><textarea id="msg" rows="3" placeholder=" " maxlength="300"></textarea
-                  ><label for="msg">Your question</label><small id="msg-e" data-msg=""></small>
-                </div>
-              </div>
-              <button class="btn"><i data-lucide="send" aria-hidden="true"></i>Send enquiry</button>
-            </form>
-            <div class="done" hidden tabindex="-1">
-              <i data-lucide="clipboard-check" aria-hidden="true"></i>
-              <h2>Your details are complete</h2>
-              <p>
-                This demo form is not connected yet, so <strong>nothing has been sent</strong>.
-                Please contact the school office directly.
-              </p>
-              <button type="button" class="btn">Edit details</button>
-            </div>
-          </div>
-        </div>
-      </section>
+          </div></section>
     </main>
 
     <!-- Footer -->
