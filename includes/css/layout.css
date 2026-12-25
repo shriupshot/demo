@@ -426,3 +426,20 @@ footer a[href^="tel:"] {
   padding: 0;
   line-height: 1.5;
 }
+
+.phones {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+  margin: 0.3rem 0;
+}
+footer .phones a {
+  margin: 0;
+  padding: 0;
+  line-height: 1.35;
+}
+.info p a[href^="tel:"] {
+  padding: 0;
+  line-height: 1.4;
+}

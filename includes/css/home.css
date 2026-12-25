@@ -1,55 +1,333 @@
 /* Home page sections */
 
-.soft { background: linear-gradient(135deg, #f1f6f3, #fdf7ee); }
-.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; align-items: center; }
-.label { color: #a75c08; font-weight: 600; text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; margin-bottom: .6rem; }
-.head { max-width: 720px; margin: 0 auto 2.5rem; text-align: center; }
-.head h2 { margin-inline: auto; }
-em { font-family: "Playfair Display", serif; font-weight: 400; }
+.soft {
+  background: linear-gradient(135deg, #f1f6f3, #fdf7ee);
+}
+.duo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+.label {
+  color: #a75c08;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.78rem;
+  margin-bottom: 0.6rem;
+}
+.head {
+  max-width: 720px;
+  margin: 0 auto 2.5rem;
+  text-align: center;
+}
+.head h2 {
+  margin-inline: auto;
+}
+em {
+  font-family: "Playfair Display", serif;
+  font-weight: 400;
+}
 
 /* About */
-.discover { position: relative; display: block; overflow: hidden; border-radius: 24px; color: #fff; }
-.discover img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .8s; }
-.discover:hover img { transform: scale(1.08); }
-.discover span { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; padding: 1rem; background: #05261488; font: 600 1.9rem Outfit, sans-serif; }
-.quote { font: italic 1.25rem "Playfair Display", serif; color: var(--g); margin: 1rem 0 1.5rem; }
+.discover {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 24px;
+  color: #fff;
+}
+.discover img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.8s;
+}
+.discover:hover img {
+  transform: scale(1.08);
+}
+.discover span {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  padding: 1rem;
+  background: #05261488;
+  font:
+    600 1.9rem Outfit,
+    sans-serif;
+}
+.quote {
+  font:
+    italic 1.25rem "Playfair Display",
+    serif;
+  color: var(--g);
+  margin: 1rem 0 1.5rem;
+}
 
 /* Academic pathways */
-.paths { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-.path { display: grid; grid-template-columns: 76px 1fr 24px; gap: 1rem; align-items: center; padding: 1.2rem; border: 1px solid #0a402118; border-radius: 20px; color: var(--ink); background: #fff; }
-.path:hover { box-shadow: 0 18px 40px #0526141f; translate: 0 -5px; }
-.path:hover > svg { translate: 6px 0; }
-.path > svg { transition: translate .3s; }
-.path strong { display: block; font: 600 1.2rem Outfit, sans-serif; color: var(--g); }
-.path small { color: #a75c08; font-weight: 600; margin-bottom: .2rem; }
-.path > span > span { display: block; font-size: .9rem; color: var(--mut); }
-.avatar { position: relative; display: grid; place-items: center; width: 76px; height: 76px; border-radius: 50%; overflow: hidden; background: var(--tint); font-size: 1.6rem; color: var(--g); }
-.avatar img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.paths {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.path {
+  display: grid;
+  grid-template-columns: 76px 1fr 24px;
+  gap: 1rem;
+  align-items: center;
+  padding: 1.2rem;
+  border: 1px solid #0a402118;
+  border-radius: 20px;
+  color: var(--ink);
+  background: #fff;
+}
+.path:hover {
+  box-shadow: 0 18px 40px #0526141f;
+  translate: 0 -5px;
+}
+.path:hover > svg {
+  translate: 6px 0;
+}
+.path > svg {
+  transition: translate 0.3s;
+}
+.path strong {
+  display: block;
+  font:
+    600 1.2rem Outfit,
+    sans-serif;
+  color: var(--g);
+}
+.path small {
+  color: #a75c08;
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+.path > span > span {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--mut);
+}
+.avatar {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--tint);
+  font-size: 1.6rem;
+  color: var(--g);
+}
+.avatar img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
 
 /* Campuses and gallery */
-.tiles, .shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
-.tile, .shot { position: relative; overflow: hidden; border-radius: 20px; aspect-ratio: 3 / 4; background: var(--g); margin: 0; }
-.shot { aspect-ratio: 1; }
-.tile img, .shot img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s; }
-.tile:hover img, .shot:hover img { transform: scale(1.1); }
-.tile figcaption, .shot span { position: absolute; inset: auto 0 0; display: flex; gap: .5rem; align-items: center; padding: 2.5rem 1rem 1rem; color: #fff; font-weight: 600; background: linear-gradient(transparent, #052614ee); }
+.tiles,
+.shots {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+.tile,
+.shot {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  aspect-ratio: 3 / 4;
+  background: var(--g);
+  margin: 0;
+}
+.shot {
+  aspect-ratio: 1;
+}
+.tile img,
+.shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s;
+}
+.tile:hover img,
+.shot:hover img {
+  transform: scale(1.1);
+}
+.tile figcaption,
+.shot span {
+  position: absolute;
+  inset: auto 0 0;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 2.5rem 1rem 1rem;
+  color: #fff;
+  font-weight: 600;
+  background: linear-gradient(transparent, #052614ee);
+}
 
 /* Admissions and WhatsApp */
-.rounded { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 24px; }
-.actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.5rem; }
-.btn.wa { background: #12733f; }
+.rounded {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 24px;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1.5rem;
+}
+.btn.wa {
+  background: #12733f;
+}
 
 @media (max-width: 820px) {
-  .duo, .paths { grid-template-columns: 1fr; gap: 1.5rem; }
-  .tiles, .shots { grid-template-columns: 1fr 1fr; gap: .7rem; }
-  .tile figcaption { font-size: .8rem; }
+  .duo,
+  .paths {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .tiles,
+  .shots {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.7rem;
+  }
+  .tile figcaption {
+    font-size: 0.8rem;
+  }
 }
 
 /* Video */
-.video video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 24px; background: #052614; box-shadow: 0 25px 60px #0526142e; }
+.video video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 24px;
+  background: #052614;
+  box-shadow: 0 25px 60px #0526142e;
+}
 
 /* Instagram feed */
-.center { justify-content: center; }
-.insta { max-width: 540px; margin: auto; overflow: hidden; border-radius: 24px; box-shadow: 0 20px 55px #0526141f; }
-.insta iframe { display: block; width: 100%; height: 680px; border: 0; background: #fff; }
-@media (max-width: 500px) { .insta iframe { height: 560px; } }
+.instagram-section .wrap {
+  width: min(1500px, 100% - 1rem);
+}
+.instagram-section .head {
+  margin-bottom: 1.5rem;
+}
+.profile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  margin-bottom: 1.8rem;
+}
+.profile > img {
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+  border-radius: 50%;
+  padding: 3px;
+  border: 3px solid #d6307a;
+}
+.profile strong {
+  display: block;
+  font:
+    600 1.35rem Outfit,
+    sans-serif;
+}
+.profile small {
+  color: var(--mut);
+  font-size: 0.95rem;
+}
+.btn.follow {
+  background: #0077cc;
+  border-radius: 8px;
+  padding: 0.7rem 1.4rem;
+}
+.feed {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2px;
+}
+.post {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1;
+  background: var(--g);
+  color: #fff;
+}
+.post img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s;
+}
+.post span {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+  justify-content: center;
+  background: #000a;
+  opacity: 0;
+  transition: 0.35s;
+}
+.post:hover img,
+.post:focus-visible img {
+  transform: scale(1.08);
+}
+.post:hover span,
+.post:focus-visible span {
+  opacity: 1;
+}
+@media (max-width: 700px) {
+  .feed {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Instagram: same medium width and card style as Our Campuses */
+.instagram-section .wrap { width: min(1180px, 100% - 2.5rem); }
+.instagram-section .feed { gap: 1rem; }
+.instagram-section .post { border-radius: 20px; }
+@media (max-width: 700px) { .instagram-section .feed { gap: 0.7rem; } }
+
+/* Instagram: compact v9 layout inside a standard-width container */
+.instagram-section .wrap {
+  width: min(1180px, 100% - 2.5rem);
+  padding: 2rem 1rem;
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 10px 40px #0526140f;
+}
+.instagram-section .feed { max-width: 900px; margin: auto; gap: 2px; }
+.instagram-section .post { border-radius: 0; }
+.instagram-section .profile { margin-bottom: 1.2rem; }
+.instagram-section .profile > img { width: 60px; height: 60px; }
+.instagram-section .profile strong { font-size: 1.1rem; }
+.instagram-section .post span { font-size: 0.85rem; }
+@media (max-width: 700px) {
+  .instagram-section .wrap { padding: 1.2rem 0.6rem; }
+  .instagram-section .feed { grid-template-columns: repeat(4, 1fr); }
+  .instagram-section .post span { font-size: 0; }
+}
+
+/* Three academic pathways in one row on wide screens */
+@media (min-width: 1000px) {
+  .paths {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

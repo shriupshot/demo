@@ -64,3 +64,10 @@ svg.lucide {
   outline: 3px solid var(--s);
   outline-offset: 3px;
 }
+
+/* One font across the whole site: Calibri (Carlito is its match on phones without Calibri) */
+*,
+*::before,
+*::after {
+  font-family: Calibri, Carlito, "Segoe UI", sans-serif !important;
+}

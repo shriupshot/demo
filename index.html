@@ -6,19 +6,18 @@
     <title>Delhi World School</title>
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@1&family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400&display=swap"
     />
-    <link rel="stylesheet" href="includes/css/tokens.css" />
-    <link rel="stylesheet" href="includes/css/layout.css" />
-    <link rel="stylesheet" href="includes/css/motion.css" />
-    <link rel="stylesheet" href="includes/css/responsive.css" />
+    <link rel="stylesheet" href="includes/css/tokens.css?v=20" />
+    <link rel="stylesheet" href="includes/css/layout.css?v=20" />
+    <link rel="stylesheet" href="includes/css/motion.css?v=20" />
+    <link rel="stylesheet" href="includes/css/responsive.css?v=20" />
     <script defer src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
-    <script defer src="includes/js/includes.js"></script>
-    <script defer src="includes/js/main.js"></script>
-    <link rel="stylesheet" href="includes/css/signature.css" />
-    <script defer src="includes/js/signature.js"></script>
-    <link rel="stylesheet" href="includes/css/home.css" />
-  </head>
+    <script defer src="includes/js/includes.js?v=20"></script>
+    <script defer src="includes/js/main.js?v=20"></script>
+    <link rel="stylesheet" href="includes/css/signature.css?v=20" />
+    <script defer src="includes/js/signature.js?v=20"></script>
+    <link rel="stylesheet" href="includes/css/home.css?v=20" /></head>
   <body>
     <!-- Header -->
     <header>
@@ -31,10 +30,33 @@
     <main>
       <section class="hero">
         <div class="wrap">
-          <h1>Rooted in values, rising in excellence</h1>
+          <p class="badge"><i data-lucide="sparkles" aria-hidden="true"></i>Affiliated to CBSE</p>
+          <h1>Where Excellence Meets Global Vision</h1>
           <p>A school where character and curiosity grow together.</p>
-          <a class="btn alt" href="admissions.html">Start admission</a
-          ><a class="btn" href="contact.html#enquiry">Book a visit</a>
+        </div>
+      </section>
+      <section class="soft">
+        <div class="wrap duo">
+          <div class="reveal video">
+            <!-- Replace assets/video/discover.mp4 with the school video -->
+            <video
+              controls
+              playsinline
+              preload="metadata"
+              poster="assets/img/video-poster.jpg"
+              aria-label="Discover Delhi World School video"
+            >
+              <source src="assets/video/discover.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="reveal">
+            <p class="label">About Delhi World School</p>
+            <h2>Nurturing Young Minds. Inspiring Tomorrow’s Leaders.</h2>
+            <p>Delhi World School is among India’s leading CBSE day schools, committed to providing a world-class, holistic education. We foster academic excellence, nurture confident individuals and develop future-ready leaders by equipping every student with the knowledge, skills and values to succeed in an ever-evolving world.</p>
+            <a class="btn" href="about.html"
+              >Discover Our School <i data-lucide="arrow-up-right" aria-hidden="true"></i
+            ></a>
+          </div>
         </div>
       </section>
       <section class="stats">
@@ -58,40 +80,8 @@
             </div>
             <div class="pop">
               <span class="ic"><i data-lucide="shield-check" aria-hidden="true"></i></span
-              ><b>CBSE &amp; ICSE</b>Future-ready curriculum
+              ><b>CBSE</b>Future-ready curriculum
             </div>
-          </div>
-          <p class="note">
-            Sample figures from the reference image, to be confirmed by the school.
-          </p>
-        </div>
-      </section>
-      <section class="soft">
-        <div class="wrap duo">
-          <div class="reveal video">
-            <!-- Replace assets/video/discover.mp4 with the school video -->
-            <video
-              controls
-              playsinline
-              preload="metadata"
-              poster="assets/img/video-poster.jpg"
-              aria-label="Discover Delhi World School video"
-            >
-              <source src="assets/video/discover.mp4" type="video/mp4" />
-            </video>
-          </div>
-          <div class="reveal">
-            <p class="label">About Delhi World School</p>
-            <h2>Nurturing Young Minds. Inspiring Tomorrow’s Leaders.</h2>
-            <p>
-              At Delhi World School, education is meaningful and holistic. We nurture curious minds,
-              build confident individuals and inspire a lifelong love of learning, preparing every
-              student to lead, innovate and thrive in an ever-changing world.
-            </p>
-            <p class="quote">Every child has a journey. We are here to make it extraordinary.</p>
-            <a class="btn" href="about.html"
-              >Discover Our School <i data-lucide="arrow-up-right" aria-hidden="true"></i
-            ></a>
           </div>
         </div>
       </section>
@@ -109,23 +99,9 @@
             <div class="path reveal">
               <span class="avatar"
                 ><img
-                  src="assets/img/early.jpg"
-                  alt="Early years student"
-                  onerror="this.onerror=null;this.src='assets/img/early.svg'" /></span
-              ><span
-                ><strong>Early Years</strong><small>Ages 3 to 5</small
-                ><span
-                  >Building strong foundations through exploration, creativity and joyful
-                  learning.</span
-                ></span
-              >
-            </div>
-            <div class="path reveal">
-              <span class="avatar"
-                ><img
                   src="assets/img/primary.jpg"
                   alt="Primary years student"
-                  onerror="this.onerror=null;this.src='assets/img/primary.svg'" /></span
+                  onerror="this.onerror=null;this.src='assets/img/primary.jpg'" /></span
               ><span
                 ><strong>Primary School</strong><small>Ages 6 to 10</small
                 ><span
@@ -139,7 +115,7 @@
                 ><img
                   src="assets/img/middle.jpg"
                   alt="Middle years student"
-                  onerror="this.onerror=null;this.src='assets/img/middle.svg'" /></span
+                  onerror="this.onerror=null;this.src='assets/img/middle.jpg'" /></span
               ><span
                 ><strong>Middle School</strong><small>Ages 11 to 13</small
                 ><span
@@ -153,14 +129,14 @@
                 ><img
                   src="assets/img/secondary.jpg"
                   alt="Secondary years student"
-                  onerror="this.onerror=null;this.src='assets/img/secondary.svg'" /></span
+                  onerror="this.onerror=null;this.src='assets/img/secondary.jpg'" /></span
               ><span
                 ><strong>Secondary School</strong><small>Ages 14 to 16</small
                 ><span
                   >Preparing students for academic excellence, future opportunities and global
                   success.</span
                 ></span
-              ><i data-lucide="chevron-right" aria-hidden="true"></i>
+              >
             </div>
           </div>
         </div>
@@ -183,9 +159,9 @@
               </figcaption>
             </figure>
             <figure class="tile reveal">
-              <img src="assets/img/campus-2.jpg" alt="" onerror="this.remove()" />
+              <img src="assets/img/campus-2.jpeg" alt="" onerror="this.remove()" />
               <figcaption>
-                <i data-lucide="map-pin" aria-hidden="true"></i>Campus name to be added
+                <i data-lucide="map-pin" aria-hidden="true"></i>Machilipatnam, Andhra Pradesh
               </figcaption>
             </figure>
             <figure class="tile reveal">
@@ -208,26 +184,39 @@
           <div class="head reveal">
             <p class="label">Instagram</p>
             <h2>Connect with Delhi World School</h2>
-            <p>
-              Discover the moments, memories and milestones that make our school community special.
-            </p>
-            <p class="actions center">
-              <a
-                class="btn"
-                href="https://www.instagram.com/dwsnagarkurnool/"
-                target="_blank"
-                rel="noopener"
-                ><i data-lucide="instagram" aria-hidden="true"></i>Follow @dwsnagarkurnool</a
-              >
-            </p>
           </div>
-          <!-- Live profile and posts from Instagram. To use an Elfsight feed instead, replace the iframe with your own Elfsight widget code. -->
-          <div class="insta">
-            <iframe
-              src="https://www.instagram.com/dwsnagarkurnool/embed/"
-              title="Delhi World School on Instagram"
-              loading="lazy"
-            ></iframe>
+          <div class="profile reveal">
+            <img src="assets/img/insta-avatar.png" alt="" />
+            <p><strong>Delhi World School</strong><small>@dwsnagarkurnool</small></p>
+            <a
+              class="btn follow"
+              href="https://www.instagram.com/dwsnagarkurnool/"
+              target="_blank"
+              rel="noopener"
+              ><i data-lucide="instagram" aria-hidden="true"></i>Follow</a
+            >
+          </div>
+          <div class="feed">
+            <!-- POST 1: photo = assets/img/insta-1.jpg, link = href below -->
+            <a class="post pop" href="https://www.instagram.com/p/DhC3gPMHDat/" target="_blank" rel="noopener">
+              <img src="assets/img/insta-1.jpg" alt="Delhi World School Instagram post 1" />
+              <span><i data-lucide="instagram" aria-hidden="true"></i>View on Instagram</span>
+            </a>
+            <!-- POST 2: photo = assets/img/insta-2.jpg, link = href below -->
+            <a class="post pop" href="https://www.instagram.com/p/DgzJDFnSurJ/" target="_blank" rel="noopener">
+              <img src="assets/img/insta-2.jpg" alt="Delhi World School Instagram post 2" />
+              <span><i data-lucide="instagram" aria-hidden="true"></i>View on Instagram</span>
+            </a>
+            <!-- POST 3: photo = assets/img/insta-3.jpg, link = href below -->
+            <a class="post pop" href="https://www.instagram.com/dwsnagarkurnool/" target="_blank" rel="noopener">
+              <img src="assets/img/insta-3.jpg" alt="Delhi World School Instagram post 3" />
+              <span><i data-lucide="instagram" aria-hidden="true"></i>View on Instagram</span>
+            </a>
+            <!-- POST 4: photo = assets/img/insta-4.jpg, link = href below -->
+            <a class="post pop" href="https://www.instagram.com/dwsnagarkurnool/" target="_blank" rel="noopener">
+              <img src="assets/img/insta-4.jpg" alt="Delhi World School Instagram post 4" />
+              <span><i data-lucide="instagram" aria-hidden="true"></i>View on Instagram</span>
+            </a>
           </div>
         </div>
       </section>

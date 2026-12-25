@@ -93,45 +93,92 @@ body {
   }
 }
 
-/* ---------- Compact statistics on phones ---------- */
+/* ---------- Compact statistics on phones: 3 on top, 2 below ---------- */
 @media (max-width: 600px) {
   .stats .wrap {
     width: calc(100% - 1rem);
     margin-top: -1.5rem;
-    padding: 0.9rem 0.4rem;
-    border-radius: 18px;
+    padding: 0.7rem 0.35rem;
+    border-radius: 16px;
   }
   .stats .grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: 0.6rem 0.25rem;
     margin: 0;
-    font-size: 0.68rem;
-    line-height: 1.35;
+  }
+  .stats .pop {
+    grid-column: span 2;
+    min-width: 0;
+    font-size: 0.64rem;
+    line-height: 1.3;
+  }
+  .stats .pop:nth-child(n + 4) {
+    grid-column: span 3;
   }
   .stats .ic {
-    width: 32px;
-    height: 32px;
-    border-radius: 10px;
-    font-size: 0.85rem;
-    margin-bottom: 0.35rem;
+    width: 28px;
+    height: 28px;
+    margin: 0 0 0.25rem;
+    border-radius: 9px;
+    font-size: 0.75rem;
   }
   .stats b {
-    font-size: 1.05rem;
-  }
-  .stats .pop:nth-child(5) {
-    grid-column: 1 / -1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    border-top: 1px solid #0a40211f;
-    padding-top: 0.6rem;
-  }
-  .stats .pop:nth-child(5) .ic {
-    margin: 0;
+    font-size: 1rem;
+    line-height: 1.3;
   }
   .stats .note {
-    font-size: 0.65rem;
-    margin-top: 0.5rem;
+    font-size: 0.6rem;
+    margin-top: 0.4rem;
   }
 }
+
+/* ---------- Phones: larger, highlighted statistics ---------- */
+@media (max-width: 600px) {
+  .stats .wrap { padding: 0.6rem; border-radius: 20px; }
+  .stats .grid { gap: 0.45rem; }
+  .stats .pop {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0.8rem 0.25rem;
+    border: 1px solid #0a40211f;
+    border-top: 4px solid var(--s);
+    border-radius: 14px;
+    background: var(--tint);
+    color: var(--ink);
+    font-size: 0.78rem;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+  .stats .ic { width: 38px; height: 38px; margin-bottom: 0.4rem; background: #fff; font-size: 1rem; }
+  .stats b { font-size: 1.55rem; font-weight: 700; line-height: 1.2; margin-bottom: 0.15rem; }
+}
+
+/* ---------- Statistics: bolder figures; larger on phones ---------- */
+.stats b {
+  font-weight: 800;
+}
+@media (max-width: 600px) {
+  .stats .pop { padding: 1rem 0.25rem; font-size: 0.9rem; }
+  .stats .ic { width: 46px; height: 46px; font-size: 1.25rem; }
+  .stats b { font-size: clamp(1.65rem, 7.8vw, 2.2rem); font-weight: 800; }
+}
+
+/* ---------- Larger logo and right-aligned menu ---------- */
+header .logo img { width: min(320px, 68vw); }
+header nav { margin-left: auto; }
+nav a svg.lucide-chevron-down { width: 1rem; height: 1rem; transition: rotate 0.3s; }
+nav li:hover > a svg.lucide-chevron-down { rotate: 180deg; }
+[id] { scroll-margin-top: 100px; }
+@media (max-width: 1140px) {
+  nav > ul > li > a svg.lucide-chevron-down { margin-left: auto; }
+  nav .sub { padding-left: 1rem; }
+}
+
+/* ---------- Hero badge ---------- */
+.hero p.badge { display: inline-flex; align-items: center; gap: 0.6rem; margin: 0 0 1.2rem; padding: 0.6rem 1.3rem; border: 1px solid #e3ac3f; border-radius: 99px; background: #1f3550e6; color: #f6c453; font-size: 1rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+
+/* ---------- Statistics is now the third section ---------- */
+section.stats { padding: 4rem 0; }
+section.stats .wrap { margin-top: 0; }
+@media (max-width: 600px) { section.stats { padding: 2rem 0; } }
